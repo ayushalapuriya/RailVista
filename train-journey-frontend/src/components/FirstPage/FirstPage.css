@@ -1,0 +1,345 @@
+/* Container */
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Sigmar+One&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+.fp-container {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    color: #fff;
+    padding: 20px;
+  }
+  .fp-background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the video covers the entire container */
+    z-index: -1; /* Places the video behind other elements */
+    opacity: 1; /* Slight transparency for better content visibility */
+  }
+  
+  .fp-header {
+    display: flex;
+    justify-content: space-between; /* Align items to the left and right */
+    align-items: center; /* Vertically center the items */
+  }
+
+  .fpbutton{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    height: 20px;
+    z-index: 10001;
+  }
+  
+  .fp-logo {
+ 
+    height: 120px;
+    width: 120px;
+    margin-left: -20px;
+    margin-top: -10px;
+
+
+  }
+  
+  .fp-login-btn {
+    background: rgba(255, 255, 255, 0.1); /* Transparent white background */
+  color: #fff;
+  font-size: 18px;
+  padding: 12px 24px;
+  border: 2px solid rgba(255, 255, 255, 0.3); /* Semi-transparent white border */
+  border-radius: 10px; /* Rounded corners */
+  backdrop-filter: blur(10px); /* Blur effect for the glass look */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 50px;
+  align-items: center;
+  margin-top: -40px;
+  margin-right: 20px;
+  }
+  
+  .fp-login-btn:hover {
+    background-color: #fafafa;
+    transform: scale(1.1);
+    color: #2b2b2b;
+  }
+  
+  /* Main Content */
+  .fp-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-grow: 1;
+  }
+  
+
+  
+  /* Get Started Button */
+  
+  .fp-get-started-btn {
+    margin-top: -100px;
+    margin-left: 45vw;
+    width: 150px;
+    height: 70px;
+    font-size: 20px;
+    background-color: #000000;
+    margin-bottom: 80px;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    transition: background-color 0.3s, transform 0.3s;
+  }
+  
+  .fp-get-started-btn:hover {
+    background-color: #ffffff;
+    transform: scale(1.1);
+    color: #1c1c1c;
+  }
+  
+  /* Glass Button */
+.glass-btn {
+  margin-bottom: -5px;
+  background: rgba(255, 255, 255, 0.1); /* Transparent white background */
+  color: #ffffff;
+  font-size: 18px;
+  padding: 12px 24px;
+  border: 2px solid rgba(255, 255, 255, 0.3); /* Semi-transparent white border */
+  border-radius: 10px; /* Rounded corners */
+  backdrop-filter: blur(10px); /* Blur effect for the glass look */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+  cursor: pointer;
+  transition: all 0.3s ease; /* Smooth transition for hover effects */
+}
+
+/* Hover Effect */
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.2); /* Slightly more opaque background */
+  border-color: rgba(255, 255, 255, 0.5); /* Border becomes more visible */
+  transform: scale(1.05); /* Slight scale effect on hover */
+}
+
+/* Active (click) Effect */
+.glass-btn:active {
+  transform: scale(0.98); /* Slight shrink on click */
+}
+
+  /* Footer */
+  .fp-footer {
+    margin-bottom: -23px;
+    text-align: center;
+    color: #ffffff;
+  }
+
+  .fp-marquee {
+    font-family: "Quantico", sans-serif;
+    text-shadow: 5px 5px 5px rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    justify-content: center;
+  }
+  
+  .locofoot1{
+    height: 150px;
+    margin-bottom: -20px;
+    margin-right: -48px;
+  }
+  .locofoot2{
+    height: 150px;
+    margin-bottom: -20px;
+    margin-left: -58px;
+  }
+
+  .lhbst1{
+    height: 190px;
+    margin-bottom: -20px;
+    margin-right: -84px;
+  }
+
+  .lhbst2{
+    height: 190px;
+    margin-bottom: -20px;
+    margin-right: -54px;
+  }
+
+  .lhbmid{
+    height: 190px;
+    margin-bottom: -20px;
+    margin-right: -54px;
+  }
+
+  .lhbend1{
+    height: 190px;
+    margin-bottom: -20px;
+    margin-left: -34px;
+  }
+
+  .lhbend2{
+    height: 190px;
+    margin-bottom: -20px;
+    margin-left: -80px;
+  }
+
+
+  .fp-marquee:hover{
+    font-size: 26px;
+  }
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .fp-title {
+      font-size: 24px;
+    }
+  
+    .fp-tagline {
+      font-size: 70px;
+    }
+  
+    .fp-get-started-btn {
+      font-size: 16px;
+      padding: 12px 30px;
+    }
+  
+    .fp-marquee {
+      font-size: 20px;
+    }
+      
+    .fp-marquee:hover{
+      font-size: 21px;
+    }
+  }
+
+
+.tgid{
+  font-family: quantico;
+}
+
+  .tagline{
+  font-style: normal;
+    color:#ffffff;
+    text-transform: uppercase;
+    font-size:36px;
+    padding-top:300px;  
+    position:fixed;
+    width:100%;
+    bottom:65%;
+    display:block;
+    scale: 2.1;
+  }
+  .flip {
+    height:50px;
+    padding: 5px;
+    overflow:hidden;
+  }
+  
+  .flip > div > div {
+    color:#fff;
+    padding:4px 12px;
+    height:45px;
+    margin-top: 45px;
+    margin-bottom:45px;
+    display:inline-block;
+  }
+
+
+  .flip div:first-child {
+    animation: show 10s linear infinite;
+  }
+  
+  .flip div:nth-child(1) div {
+    background: #87A2FF; /* Background color for the first child */
+  }
+  
+  .flip div:nth-child(2) div {
+    background: #15B392; /* Background color for the second child */
+  }
+  
+  .flip div:nth-child(3) div {
+    background: #f7c91a; /* Background color for the third child */
+  }
+  
+  .flip div:nth-child(4) div {
+    background: #9b42f3; /* Background color for the fourth child */
+  }
+  
+  .flip div:nth-child(5) div {
+    background: #ff9100; /* Background color for the fifth child */
+  }
+  
+  @keyframes show {
+    0% {
+      margin-top: -340px; /* Start position (hidden above) */
+    }
+    6.25% {
+      margin-top: -340px; /* Move to the second item */
+    }
+    12.5% {
+      margin-top: -255px; /* Pause on the second item */
+    }
+    18.75% {
+      margin-top: -255px; /* Move to the third item */
+    }
+    25% {
+      margin-top: -170px; /* Pause on the third item */
+    }
+    31.25% {
+      margin-top: -170px; /* Move to the first item (visible at the bottom) */
+    }
+    37.5% {
+      margin-top: -85px; /* Loop back to the start */
+    }
+    43.75%{
+      margin-top: -85px;
+    }
+    50%{
+      margin-top: 0px;
+    }
+    56.25%{
+      margin-top: 0px;
+    }
+    62.5%{
+      margin-top: -85px;
+    }
+    68.75%{
+      margin-top: -85px;
+    }
+    75%{
+      margin-top: -170px;
+    }
+    81.25%{
+      margin-top: -170px;
+    }
+    87.5%{
+      margin-top: -255px;
+    }
+    93.75%{
+      margin-top: -255px;
+    }
+    100%{
+      margin-top: -340px;
+    }
+  }
+
+
+  
